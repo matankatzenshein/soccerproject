@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.next/
+.out/
+coverage/
+
+# Data & Models
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
